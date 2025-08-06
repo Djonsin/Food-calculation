@@ -1,0 +1,56 @@
+{
+    "products": {
+        "Гречка": {
+            "calories": 100.0,
+            "protein": 4.0,
+            "fat": 4.0,
+            "carbs": 4.0
+        },
+        "Гречк": {
+            "calories": 100.0,
+            "protein": 2.0,
+            "fat": 34.0,
+            "carbs": 4.0
+        },
+        "Колбаса": {
+            "calories": 100.0,
+            "protein": 2.0,
+            "fat": 2.0,
+            "carbs": 2.0
+        },
+        "Банан": {
+            "calories": 100.0,
+            "protein": 3.0,
+            "fat": 3.0,
+            "carbs": 3.0
+        }
+    },
+    "templates": {
+        "Завтрак": [
+            {
+                "name": "Колбаса",
+                "weight": 150.0,
+                "calories": 150.0,
+                "protein": 3.0,
+                "fat": 3.0,
+                "carbs": 3.0
+            },
+            {
+                "name": "Гречка",
+                "weight": 150.0,
+                "calories": 150.0,
+                "protein": 6.0,
+                "fat": 6.0,
+                "carbs": 6.0
+            },
+            {
+                "name": "Банан",
+                "weight": 150.0,
+                "calories": 150.0,
+                "protein": 4.5,
+                "fat": 4.5,
+                "carbs": 4.5
+            }
+        ]
+    }
+}
